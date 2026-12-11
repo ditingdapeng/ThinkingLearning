@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文表达词性审查"
+  short_description: "用写作课的四类词性逐句审查中文表达，指出搭配疑点并给出保留原意的改法"
+  default_prompt: "请用 $chinese-pos-expression-audit 审查下面这段中文，按需查阅课程，指出具体词语的搭配问题，并给出保留原意的局部改法。"

@@ -4,7 +4,7 @@ AI Agent 学习技能包集合 - 为 AI Agent 设计的自包含学习系统。
 
 ## 设计理念
 
-每个技能包（`*-skills/`）都是**自包含**的，可以直接复制到任何支持 Skills 的 AI Agent 中使用。
+每个技能包目录都是**自包含**的，可以直接复制到任何支持 Skills 的 AI Agent 中使用。
 
 **核心原则**：
 - AI 是学生的学习伙伴和引路人
@@ -32,6 +32,24 @@ first-principles-skills/
 
 **学习数据**存储在同级目录 `first-principles-study/{user_id}/`
 
+### [chinese-pos-expression-audit](chinese-pos-expression-audit/) - 中文表达词性审查
+
+用名词、动词、形容词、副词四类词的组合关系审查中文句段，逐处指出读者可能误解的搭配，并给出保留原意的最小改法。
+
+**审查方式**：单句内部核对主谓动宾与定语状语 → 检查抽象表述有没有具体参照 → 核对句间前提是否成立、是否给读者提供了新信息
+
+**触发场景**：从词性找表达问题、核对主谓动宾和修饰范围、检查动作或比喻是否搭配、打磨说理文 / 规范 / 教程
+
+**目录结构**：
+```
+chinese-pos-expression-audit/
+├── SKILL.md                   # 核心配置（入口文件）
+├── agents/openai.yaml         # Codex 技能列表显示信息
+└── references/                # 六份课程整理稿，按疑点查阅
+```
+
+**来源**：`references/` 整理自李笑来写作课六讲的转写稿；`SKILL.md` 的审查流程与输出格式在此基础上重新编排。
+
 ## 如何使用
 
 ### 在 Claude Code 中使用
@@ -41,8 +59,8 @@ first-principles-skills/
 
 ### 部署到其他 Agent
 
-1. 复制整个 `*-skills/` 目录到目标项目
-2. 在同级目录创建对应的 `*-study/` 目录存储用户数据
+1. 复制整个技能包目录到目标项目
+2. 需要记录学习数据的技能包，在同级目录创建对应的 `*-study/` 目录
 3. 配置 Agent 读取 `SKILL.md` 作为行为准则
 
 ## 技能包规范
@@ -51,10 +69,11 @@ first-principles-skills/
 
 | 文件/目录 | 作用 |
 |----------|------|
-| `SKILL.md` | 核心配置，定义角色、行为、触发词 |
-| `courses/` | 课程内容 |
+| `SKILL.md` | 核心配置，定义角色、行为、触发词（必需） |
 | `references/` | 参考文档 |
-| `templates/` | 用户数据模板 |
+| `courses/` | 课程内容（按需） |
+| `templates/` | 用户数据模板（按需） |
+| `agents/openai.yaml` | Codex 技能列表的显示信息（可选，其他 Agent 可忽略） |
 
 ## 项目结构
 
@@ -65,6 +84,10 @@ ThinkingLearning/
 │   ├── courses/
 │   ├── references/
 │   └── templates/
+├── chinese-pos-expression-audit/   # 中文表达词性审查技能包
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   └── references/
 ├── first-principles-study/    # 用户学习数据（gitignore）
 ├── .gitignore
 └── README.md
