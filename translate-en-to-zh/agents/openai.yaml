@@ -1,0 +1,4 @@
+interface:
+  display_name: "英译中：语境翻译与校译"
+  short_description: "按上下文翻译英文，核对论证、术语与语气，打磨自然准确的中文"
+  default_prompt: "请用 $translate-en-to-zh 通读这篇英文，再译成自然准确的中文；如果有影响原意的歧义，先和我讨论。"

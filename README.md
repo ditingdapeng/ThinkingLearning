@@ -50,6 +50,24 @@ chinese-pos-expression-audit/
 
 **来源**：`references/` 整理自李笑来写作课六讲的转写稿；`SKILL.md` 的审查流程与输出格式在此基础上重新编排。
 
+### [translate-en-to-zh](translate-en-to-zh/) - 英译中：语境翻译与校译
+
+立足全文语境与段落论证关系，将英文文章、段落或引语译成自然准确的中文，支持对照英文校译、多译本比较与原句含义辨析。
+
+**工作方式**：通读原文把握主旨与段落功能 → 按意群重组中文并辨析概念、比喻、语气与歧义 → 先单读中文做词性表达审查（优先联动 `chinese-pos-expression-audit`），再对照英文逐意群复核忠实度
+
+**触发场景**：英译中、去除翻译腔、辨析抽象概念与文化比喻、对照英文校译或比较中译本、打磨公众号等中文译稿
+
+**目录结构**：
+```
+translate-en-to-zh/
+├── SKILL.md                   # 核心配置（入口文件）
+├── agents/openai.yaml         # Codex 技能列表显示信息
+└── references/                # 翻译取舍与校译对照案例，按难点查阅
+```
+
+**来源**：提炼自英文长文多轮翻译、语义辨析与中文词性审查的实战校译经验；中文审校阶段优先联动同级 [chinese-pos-expression-audit](chinese-pos-expression-audit/)，单独部署时可退回内置词性自检清单独立使用。
+
 ## 如何使用
 
 ### 在 Claude Code 中使用
@@ -85,6 +103,10 @@ ThinkingLearning/
 │   ├── references/
 │   └── templates/
 ├── chinese-pos-expression-audit/   # 中文表达词性审查技能包
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   └── references/
+├── translate-en-to-zh/        # 英译中语境翻译与校译技能包
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── references/
