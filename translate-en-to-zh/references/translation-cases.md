@@ -60,6 +60,22 @@
 
 同段的 *You can judge intelligence based on the system’s ability to iterate and persist with trial and error.* 可以直接写成判断句：“衡量一个系统智力的高低，就看它能不能在试错中反复调整、坚持下去。”别只剩“反复尝试”，丢掉每次根据结果调整的意思。
 
+**长定语里还有一个动作时，先看两个动作是谁做的。** 第 1 篇“阶段”一节，*the chaos that would consume most people … becomes tolerable* 先说混乱足以压垮多数人，再说你在前述条件下能撑过去。写成“那些……足以吞没大多数人的混乱，你就能承受得住”，读者要等到“混乱”才知道什么会吞没谁，又要回头找“承受”的对象。不妨先写“你会遇到种种混乱，足以把大多数人压垮”，再用“可只要……”把条件接回“你就能……撑下去”。拆句时保住两拨人的对照，也别把假设写成已经发生的事。
+
+自拟对照：*The noise that would wake most guests barely disturbs her.* 可译“这样的动静足以吵醒大多数客人，她却几乎不受影响。”但 *Only the guests who heard the noise woke up* 中，定语是在限定**哪些人**醒了，宜保留为“只有听见动静的客人才醒了”。若拆成“客人听见了动静，醒了”，就把一部分人写成了所有人。要不要拆，看定语是在说另一件事，还是在圈定对象，不按字数决定。
+
+**否定句后接括号名词时，先查括号是在解释紧邻的名词，还是在评价整件事。** 第 2 篇“如何真正快速学会任何东西”一节，上文先说学习失败是因为缺少负反馈回路，接着举例：没有深层目标时，*a night of heavy drinking and partying won’t register as a problem (negative feedback)*。括号里的 *negative feedback* 是给 *a problem* 作同位注脚（察觉问题即触发负反馈），否定词 *won’t* 只管外层的 *register as*。初译写成“在你这儿根本算不上什么问题（没有负反馈）”，把句外否定重复塞进括号，让人误以为括号只是另补一句结果，丢掉了“问题即负反馈信号”这层概念对应；定稿改为“在你这儿根本不会被当成问题（也就是负反馈）”，否定留在括号外，用“也就是”标出同位释义。
+
+自拟对照：*Without a baseline, the monitor won’t flag latency spikes (early warning signals).* 括号同样在说明“延迟尖峰”扮演的角色，可译“没有基准线，监控就不会标出延迟尖峰（也就是早期预警信号）”，不宜写成“（没有早期预警信号）”。但 *He didn’t bring a backup drive (a rookie mistake)* 中，“新手常犯的错”评判的是“没带备用硬盘”整件事，并非“备用硬盘”的别称，应译“他没带备用硬盘（这是新手常犯的错）”，不能套用“也就是”。
+
+**定语从句后接原因从句时，先看原因在解释主句动作还是定语里的判断。** 第 3 篇“如果你想在未来蓬勃发展，学会这 2 项技能中的 1 项”一节，谈内容创作需要亲身判断好坏时写：*You still need education that AI can’t give you, because you haven’t started the process of trial and error. You don’t know what to ask.* 后一句点明“不知道该问什么”，可见 *because* 解释的是为什么这项教育 *AI can’t give you*，而不是为什么“你需要教育”。审前稿把定语前置成“你依然需要那些 AI 给不了你的历练与教育，因为你还没有开启试错的过程”，留在句尾的“因为”便错挂到了主句谓语“需要”上，让人困惑“没开始试错”与“需要教育”有何因果；定稿拆开后置为“你依然需要受一番教育，而且是 AI 给不了你的那种教育——因为你还没有开启试错的过程”，让原因紧接它真正解释的判断。
+
+自拟对照：*He relies on instincts that textbooks can’t teach, because nobody has written down those edge cases.* 原因在解释“课本为何教不会”，宜后置接续：“他靠的是直觉，而且是课本教不会的那种直觉——因为没人把那些边缘情况写下来过。”但 *She archived the tickets that the team closed last month, because the board was getting too crowded* 表面语序相同，原因却在解释主句的“归档”，应保留定语前置：“她把团队上个月已关闭的工单归档了，因为看板太挤了。”若机械把定语拆到“因为”前，反而会误写成团队因看板太挤才关闭工单。
+
+**带推测词的原因从句前移时，别把从句的不确定性传染给笃定的主句。** 第 4 篇“第 1–2 天：迅速减少输入”一节，作者要求读者不带手机出门散步，紧接着打预防针：*This walk won’t do much for you since it may be your first time, but trust the process.* 后半句 *but trust the process* 是在稳住读者预期，主句 *won’t do much for you* 用的是确定否定；*may* 只留在 *since* 从句里，用来给不同读者的实际情况留出余地。初译写成“如果是头一回这么走，这趟散步可能不会给你带来太大触动”，审前稿补回因果后仍写成“因为你可能是头一回这么干，这趟散步也许不会给你带来太大触动”——把原因前移成“因为……可能……”时，顺手给主句也添了“可能／也许”，替作者把笃定的预期管理软化成了猜测；定稿改为“因为这可能是你头一回这么走，这趟散步不会有多大效果，但请相信这个过程”，把推测锁在原因从句内。
+
+自拟对照：*This exercise won’t feel natural at first since you may be used to editing while you write, so keep your hands moving.* 主句同样是在提前交代必经的不适，宜译“因为你可能习惯了边写边改，这项练习刚开始做起来不会自然，所以手别停”，不必给主句添“也许”。但 *The migration might still stall since a background worker may be holding the lock* 中，主句原本就用 *might* 表达推测，前移原因时应保留两处不确定性：“因为后台进程可能正占着锁，这次迁移也许还是会卡住”，不能反过来把主句硬改成确定断言。
+
 ## 9. 口语要像作者在说话，不像编辑在造金句
 
 - *If you're anything like me, you think new years resolutions are stupid.* 作者在开头拉近距离，接着谈定目标。不必写“如果你和我差不多，你会觉得新年立志很蠢”，可以写“要是你跟我有一点像，多半也会觉得定新年目标很蠢。”保留“很蠢”的锋芒，不把它磨成“不太明智”，也不另加对读者的嘲讽。
